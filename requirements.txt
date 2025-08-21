@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+requests
+beautifulsoup4
+sqlalchemy
+python-dotenv
+langchain-google-genai
+langchain-core
+scikit-learn
+pydantic
